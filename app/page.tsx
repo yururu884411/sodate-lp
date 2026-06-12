@@ -36,7 +36,7 @@ function HeroSection() {
         続けやすいアドバイスをくれる習慣コーチアプリ
       </p>
       <a
-        href="#register"
+        href="https://sodate.vercel.app/auth/signup"
         className="inline-block bg-green-500 hover:bg-green-600 active:scale-95 text-white font-bold text-lg px-8 py-4 rounded-full shadow-lg transition-all"
       >
         早期登録はこちら 🌿
@@ -260,7 +260,7 @@ function PricingSection() {
                 ))}
               </ul>
               <a
-                href="#register"
+                href={plan.highlight ? "https://sodate.vercel.app/auth/signup" : "#register"}
                 className={`block text-center font-bold py-3 rounded-full transition-colors text-sm ${
                   plan.highlight
                     ? "bg-green-500 hover:bg-green-600 text-white"
